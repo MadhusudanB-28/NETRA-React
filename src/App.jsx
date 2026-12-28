@@ -7,7 +7,7 @@ function App() {
     return (
     	<>      
         	<Header></Header>
-        	<main class="page">        
+        	<main className="page">        
             
         	</main>      
     	</>
